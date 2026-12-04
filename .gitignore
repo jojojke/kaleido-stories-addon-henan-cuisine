@@ -1,0 +1,29 @@
+# Gradle / 构建产物
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Minecraft 开发环境运行目录（含日志、崩溃报告、存档、本机路径）
+run/
+run-data/
+logs/
+crash-reports/
+
+# IDE
+.idea/
+*.iml
+.mcstudio/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 本地依赖包：森罗厨房等第三方模组 jar 不随仓库分发
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# 系统
+Thumbs.db
+.DS_Store
