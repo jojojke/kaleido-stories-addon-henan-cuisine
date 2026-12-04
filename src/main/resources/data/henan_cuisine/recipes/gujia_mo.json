@@ -1,0 +1,22 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "kaleidoscope_cookery:raw_dough"
+    },
+    {
+      "item": "kaleidoscope_cookery:raw_dough"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:gujia_mo"
+  },
+  "stir_fry_count": 3,
+  "time": 220
+}

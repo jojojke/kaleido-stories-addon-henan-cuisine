@@ -1,0 +1,31 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "cooking_bubble_color": 14145430,
+  "cooking_texture": "kaleidoscope_cookery:stockpot/default_cooking",
+  "empty_carrier": true,
+  "finished_bubble_color": 12419123,
+  "finished_texture": "kaleidoscope_cookery:stockpot/default_finished",
+  "ingredients": [
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "kaleidoscope_cookery:dried_tea_leaves"
+    },
+    {
+      "item": "minecraft:brown_dye"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:chansi_jidan",
+    "count": 3
+  },
+  "soup_base": "minecraft:water",
+  "time": 300
+}

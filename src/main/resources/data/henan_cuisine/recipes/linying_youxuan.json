@@ -1,0 +1,25 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:linying_youxuan"
+  },
+  "stir_fry_count": 3,
+  "time": 220
+}

@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:wuzhi_youcha"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.jiaozuo.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.jiaozuo.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_wuzhi_youcha": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:wuzhi_youcha"
+      }
+    },
+    "make_naotang_lurou": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:naotang_lurou"
+      }
+    },
+    "make_mengzhou_chaomian": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:mengzhou_chaomian"
+      }
+    },
+    "make_macun_shaohongji": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:macun_shaohongji"
+      }
+    },
+    "make_huaifu_zhimatang": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:huaifu_zhimatang"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_wuzhi_youcha",
+      "make_naotang_lurou",
+      "make_mengzhou_chaomian",
+      "make_macun_shaohongji",
+      "make_huaifu_zhimatang"
+    ]
+  ]
+}

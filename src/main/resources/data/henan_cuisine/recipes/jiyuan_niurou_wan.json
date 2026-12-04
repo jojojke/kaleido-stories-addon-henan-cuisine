@@ -1,0 +1,32 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "cooking_bubble_color": 14145430,
+  "cooking_texture": "kaleidoscope_cookery:stockpot/default_cooking",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "finished_bubble_color": 12419123,
+  "finished_texture": "kaleidoscope_cookery:stockpot/default_finished",
+  "ingredients": [
+    {
+      "tag": "forge:raw_beef"
+    },
+    {
+      "tag": "forge:raw_beef"
+    },
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "kaleidoscope_cookery:lettuce"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:jiyuan_niurou_wan"
+  },
+  "soup_base": "minecraft:water",
+  "time": 300
+}

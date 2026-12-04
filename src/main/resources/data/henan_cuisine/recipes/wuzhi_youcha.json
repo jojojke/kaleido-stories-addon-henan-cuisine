@@ -1,0 +1,38 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "cooking_bubble_color": 14145430,
+  "cooking_texture": "kaleidoscope_cookery:stockpot/default_cooking",
+  "carrier": {
+    "item": "minecraft:glass_bottle"
+  },
+  "finished_bubble_color": 12419123,
+  "finished_texture": "kaleidoscope_cookery:stockpot/default_finished",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:wuzhi_youcha"
+  },
+  "soup_base": "minecraft:water",
+  "time": 300
+}

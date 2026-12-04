@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:puyang_zhuangmo"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.puyang.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.puyang.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_puyang_zhuangmo": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:puyang_zhuangmo"
+      }
+    },
+    "make_guo_liangpi": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:guo_liangpi"
+      }
+    },
+    "make_pucheng_huaji_tang": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:pucheng_huaji_tang"
+      }
+    },
+    "make_liubai_xiangchang": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:liubai_xiangchang"
+      }
+    },
+    "make_shuangmiao_liangfen": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:shuangmiao_liangfen"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_puyang_zhuangmo",
+      "make_guo_liangpi",
+      "make_pucheng_huaji_tang",
+      "make_liubai_xiangchang",
+      "make_shuangmiao_liangfen"
+    ]
+  ]
+}

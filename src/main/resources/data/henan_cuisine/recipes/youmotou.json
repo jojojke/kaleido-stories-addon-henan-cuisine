@@ -1,0 +1,20 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:raw_dough"
+    },
+    {
+      "item": "kaleidoscope_cookery:raw_dough"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:youmotou",
+    "count": 3
+  },
+  "stir_fry_count": 3,
+  "time": 180
+}

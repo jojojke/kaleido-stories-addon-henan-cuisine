@@ -1,0 +1,28 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:raw_dough"
+    },
+    {
+      "item": "kaleidoscope_cookery:raw_dough"
+    },
+    {
+      "tag": "forge:raw_pork"
+    },
+    {
+      "tag": "forge:raw_pork"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:yongcheng_shuijianbao"
+  },
+  "stir_fry_count": 3,
+  "time": 220
+}

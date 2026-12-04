@@ -1,0 +1,32 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "cooking_bubble_color": 14145430,
+  "cooking_texture": "kaleidoscope_cookery:stockpot/default_cooking",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "finished_bubble_color": 12419123,
+  "finished_texture": "kaleidoscope_cookery:stockpot/default_finished",
+  "ingredients": [
+    {
+      "item": "kaleidoscope_cookery:raw_dough"
+    },
+    {
+      "item": "kaleidoscope_cookery:raw_dough"
+    },
+    {
+      "tag": "forge:raw_pork"
+    },
+    {
+      "tag": "forge:raw_pork"
+    },
+    {
+      "item": "kaleidoscope_cookery:lettuce"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:huaiyang_huntun"
+  },
+  "soup_base": "minecraft:water",
+  "time": 300
+}

@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:jiaxian_heluo_mian"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.pingdingshan.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.pingdingshan.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_jiaxian_heluo_mian": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:jiaxian_heluo_mian"
+      }
+    },
+    "make_languocai": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:languocai"
+      }
+    },
+    "make_yangrou_chongtang": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:yangrou_chongtang"
+      }
+    },
+    "make_ruzhou_guokui": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:ruzhou_guokui"
+      }
+    },
+    "make_luomo_juan_cai": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:luomo_juan_cai"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_jiaxian_heluo_mian",
+      "make_languocai",
+      "make_yangrou_chongtang",
+      "make_ruzhou_guokui",
+      "make_luomo_juan_cai"
+    ]
+  ]
+}

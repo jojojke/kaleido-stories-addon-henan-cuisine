@@ -1,0 +1,28 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "cooking_bubble_color": 14145430,
+  "cooking_texture": "kaleidoscope_cookery:stockpot/default_cooking",
+  "empty_carrier": true,
+  "finished_bubble_color": 12419123,
+  "finished_texture": "kaleidoscope_cookery:stockpot/default_finished",
+  "ingredients": [
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "tag": "forge:eggs"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "kaleidoscope_cookery:dried_tea_leaves"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:shanzhou_zaodan",
+    "count": 2
+  },
+  "soup_base": "minecraft:water",
+  "time": 300
+}

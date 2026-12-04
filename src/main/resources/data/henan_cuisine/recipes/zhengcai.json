@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "cook_tick": 1200,
+  "ingredient": {
+    "item": "kaleidoscope_cookery:lettuce"
+  },
+  "result": {
+    "item": "henan_cuisine:zhengcai"
+  }
+}

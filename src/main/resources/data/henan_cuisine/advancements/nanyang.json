@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:xinye_banmian"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.nanyang.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.nanyang.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_xinye_banmian": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:xinye_banmian"
+      }
+    },
+    "make_fangcheng_huimian": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:fangcheng_huimian"
+      }
+    },
+    "make_dengzhou_wozi_mian": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:dengzhou_wozi_mian"
+      }
+    },
+    "make_nanyang_daguo_lurou": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:nanyang_daguo_lurou"
+      }
+    },
+    "make_zhengcai": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:zhengcai"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_xinye_banmian",
+      "make_fangcheng_huimian",
+      "make_dengzhou_wozi_mian",
+      "make_nanyang_daguo_lurou",
+      "make_zhengcai"
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:huimian"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.zhengzhou.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.zhengzhou.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_huimian": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:huimian"
+      }
+    },
+    "make_geji_menbing": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:geji_menbing"
+      }
+    },
+    "make_tongzi_ji": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:tongzi_ji"
+      }
+    },
+    "make_youmotou": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:youmotou"
+      }
+    },
+    "make_dengfeng_jiaogai_shaobing": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:dengfeng_jiaogai_shaobing"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_huimian",
+      "make_geji_menbing",
+      "make_tongzi_ji",
+      "make_youmotou",
+      "make_dengfeng_jiaogai_shaobing"
+    ]
+  ]
+}

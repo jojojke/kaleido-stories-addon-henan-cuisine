@@ -1,0 +1,28 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "ingredients": [
+    {
+      "tag": "forge:raw_pork"
+    },
+    {
+      "tag": "forge:raw_pork"
+    },
+    {
+      "item": "henan_cuisine:pig_intestine"
+    },
+    {
+      "item": "minecraft:brown_dye"
+    },
+    {
+      "item": "kaleidoscope_cookery:flour"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:liubai_xiangchang"
+  },
+  "stir_fry_count": 3,
+  "time": 220
+}

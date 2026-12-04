@@ -1,0 +1,51 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:shizi_mo"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.hebi.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.hebi.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_shizi_mo": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:shizi_mo"
+      }
+    },
+    "make_chansi_jidan": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:chansi_jidan"
+      }
+    },
+    "make_hebi_hutu": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:hebi_hutu"
+      }
+    },
+    "make_qihe_jiyu": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:qihe_jiyu"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_shizi_mo",
+      "make_chansi_jidan",
+      "make_hebi_hutu",
+      "make_qihe_jiyu"
+    ]
+  ]
+}
