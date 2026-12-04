@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:shuan_niudu"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.zhumadian.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.zhumadian.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_shuan_niudu": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:shuan_niudu"
+      }
+    },
+    "make_zhimaye_miantiao": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:zhimaye_miantiao"
+      }
+    },
+    "make_queshan_liangfen": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:queshan_liangfen"
+      }
+    },
+    "make_runan_doupifu": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:runan_doupifu"
+      }
+    },
+    "make_jiaomo": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:jiaomo"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_shuan_niudu",
+      "make_zhimaye_miantiao",
+      "make_queshan_liangfen",
+      "make_runan_doupifu",
+      "make_jiaomo"
+    ]
+  ]
+}

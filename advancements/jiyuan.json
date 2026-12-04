@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:jidan_bufan"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.jiyuan.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.jiyuan.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_jidan_bufan": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:jidan_bufan"
+      }
+    },
+    "make_wangwushan_tumo": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:wangwushan_tumo"
+      }
+    },
+    "make_jiyuan_niurou_wan": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:jiyuan_niurou_wan"
+      }
+    },
+    "make_xiajie_shuijianbao": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:xiajie_shuijianbao"
+      }
+    },
+    "make_jiefu_roujiamo": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:jiefu_roujiamo"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_jidan_bufan",
+      "make_wangwushan_tumo",
+      "make_jiyuan_niurou_wan",
+      "make_xiajie_shuijianbao",
+      "make_jiefu_roujiamo"
+    ]
+  ]
+}

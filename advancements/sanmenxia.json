@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:lingbao_yangrou_tang"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.sanmenxia.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.sanmenxia.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_lingbao_yangrou_tang": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:lingbao_yangrou_tang"
+      }
+    },
+    "make_shanzhou_shizi_mo": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:shanzhou_shizi_mo"
+      }
+    },
+    "make_shanzhou_zaodan": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:shanzhou_zaodan"
+      }
+    },
+    "make_lingbao_roujiamo": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:lingbao_roujiamo"
+      }
+    },
+    "make_shuihua_tanggao": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:shuihua_tanggao"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_lingbao_yangrou_tang",
+      "make_shanzhou_shizi_mo",
+      "make_shanzhou_zaodan",
+      "make_lingbao_roujiamo",
+      "make_shuihua_tanggao"
+    ]
+  ]
+}

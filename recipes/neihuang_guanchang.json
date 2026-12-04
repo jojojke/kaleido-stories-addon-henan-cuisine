@@ -1,0 +1,34 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "carrier": {
+    "item": "minecraft:bowl"
+  },
+  "ingredients": [
+    {
+      "item": "henan_cuisine:pig_intestine"
+    },
+    {
+      "item": "henan_cuisine:pig_intestine"
+    },
+    {
+      "item": "henan_cuisine:pig_blood"
+    },
+    {
+      "item": "henan_cuisine:pig_blood"
+    },
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "item": "kaleidoscope_cookery:flour"
+    },
+    {
+      "tag": "forge:crops/chilipepper"
+    }
+  ],
+  "result": {
+    "item": "henan_cuisine:neihuang_guanchang"
+  },
+  "stir_fry_count": 3,
+  "time": 240
+}

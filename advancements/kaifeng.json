@@ -1,0 +1,58 @@
+{
+  "parent": "henan_cuisine:root",
+  "display": {
+    "icon": {
+      "item": "henan_cuisine:kaifeng_soupdumpling"
+    },
+    "title": {
+      "translate": "advancements.henan_cuisine.kaifeng.title"
+    },
+    "description": {
+      "translate": "advancements.henan_cuisine.kaifeng.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "make_kaifeng_soupdumpling": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:kaifeng_soupdumpling"
+      }
+    },
+    "make_kaifeng_yangrou_kangmo": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:kaifeng_yangrou_kangmo"
+      }
+    },
+    "make_kaifeng_chao_liangfen": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:kaifeng_chao_liangfen"
+      }
+    },
+    "make_kaifeng_huasheng_gao": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:kaifeng_huasheng_gao"
+      }
+    },
+    "make_kaifeng_huangmen_yu": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "henan_cuisine:kaifeng_huangmen_yu"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "make_kaifeng_soupdumpling",
+      "make_kaifeng_yangrou_kangmo",
+      "make_kaifeng_chao_liangfen",
+      "make_kaifeng_huasheng_gao",
+      "make_kaifeng_huangmen_yu"
+    ]
+  ]
+}
