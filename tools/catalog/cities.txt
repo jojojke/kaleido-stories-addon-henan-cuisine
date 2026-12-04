@@ -1,0 +1,18 @@
+anyang	安阳	10	daokao_chaiji, anyang_jianxue, bianfencai, laomiao_niurou, anyang_pizha, anyang_sanbugan, neihuang_guanchang, anyang_sanxun, shuiye_sushaobing, wuxiang_doumo
+zhengzhou	郑州	5	huimian, geji_menbing, tongzi_ji, youmotou, dengfeng_jiaogai_shaobing
+kaifeng	开封	5	kaifeng_soupdumpling, kaifeng_yangrou_kangmo, kaifeng_chao_liangfen, kaifeng_huasheng_gao, kaifeng_huangmen_yu
+luoyang	洛阳	5	luoyang_niurou_tang, luoyang_jiang_miantiao, luoyang_xiaojie_guotie, luoyang_tangmianjiao, luoyang_guozi_youcha
+pingdingshan	平顶山	5	jiaxian_heluo_mian, languocai, yangrou_chongtang, ruzhou_guokui, luomo_juan_cai
+hebi	鹤壁	4	shizi_mo, chansi_jidan, hebi_hutu, qihe_jiyu
+xinxiang	新乡	5	hongmen_yangrou, huojia_heluotiao, juanjian, shaobing_jia_cai, sima_shaohongji
+jiaozuo	焦作	5	wuzhi_youcha, naotang_lurou, mengzhou_chaomian, macun_shaohongji, huaifu_zhimatang
+puyang	濮阳	5	puyang_zhuangmo, guo_liangpi, pucheng_huaji_tang, liubai_xiangchang, shuangmiao_liangfen
+xuchang	许昌	5	wangluo_zhuti, xiangcheng_menmian, shixiang_doufu, xuchang_daguocai, yuzhou_menzi
+luohe	漯河	5	beiwudu_hulatang, gangzi_mo, linying_youxuan, luohe_shaguo_mian, fancheng_niurou
+sanmenxia	三门峡	5	lingbao_yangrou_tang, shanzhou_shizi_mo, shanzhou_zaodan, lingbao_roujiamo, shuihua_tanggao
+nanyang	南阳	5	xinye_banmian, fangcheng_huimian, dengzhou_wozi_mian, nanyang_daguo_lurou, zhengcai
+shangqiu	商丘	5	yongcheng_shuijianbao, shuiji_mo, ningling_shaozitang, xiayi_shatang, yucheng_lvrou
+xinyang	信阳	5	gushi_ekuai, menjuan_rou, xinyang_ciba, nanwan_yukuai, reganmian
+zhoukou	周口	5	xiaoyaozhen_hulatang, dengcheng_zhuti, huaiyang_huntun, huaiyang_pucai, gujia_mo
+zhumadian	驻马店	5	shuan_niudu, zhimaye_miantiao, queshan_liangfen, runan_doupifu, jiaomo
+jiyuan	济源	5	jidan_bufan, wangwushan_tumo, jiyuan_niurou_wan, xiajie_shuijianbao, jiefu_roujiamo
